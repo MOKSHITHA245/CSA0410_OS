@@ -1,0 +1,28 @@
+#!/bin/bash
+
+echo "SYSTEM INFORMATION"
+echo "-------------------"
+
+echo "Username:"
+whoami
+
+echo "Current Date and Time:"
+date
+
+echo "Operating System:"
+uname -o
+
+echo "Kernel Information:"
+uname -r
+
+echo "CPU Information:"
+lscpu | grep "Model name"
+
+echo "Memory Usage:"
+free -h
+
+echo "Disk Usage:"
+df -h
+
+echo "System Uptime:"
+uptime
