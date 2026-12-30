@@ -1,0 +1,21 @@
+#!/bin/bash
+
+echo "CPU and Memory Monitoring"
+
+echo "-------------------------"
+
+echo "CPU Usage:"
+
+top -bn1 | grep "%Cpu"
+
+echo "-------------------------"
+
+echo "Memory Usage:"
+
+free -h
+
+echo "-------------------------"
+
+echo "Disk Usage:"
+
+df -h /

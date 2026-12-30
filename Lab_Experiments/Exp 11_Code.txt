@@ -1,0 +1,24 @@
+#!/bin/bash
+
+echo "Command Pipeline, Input and Output Redirection"
+
+echo "Ravi
+Anu
+Kiran
+Mohan
+Sita" > names.txt
+
+echo "Original File:"
+cat names.txt
+
+echo "Input Redirection:"
+sort < names.txt
+
+echo "Command Pipeline:"
+cat names.txt | sort | head -3
+
+echo "Output Redirection:"
+sort < names.txt > sorted.txt
+
+echo "Final Sorted File:"
+cat sorted.txt

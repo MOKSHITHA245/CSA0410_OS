@@ -1,0 +1,18 @@
+#!/bin/bash
+
+echo "Enter group name:"
+read group
+
+echo "Enter username:"
+read user
+
+sudo groupadd "$group"
+sudo useradd -m -g "$group" "$user"
+
+echo "User and group created successfully"
+
+echo "User Information:"
+id "$user"
+
+echo "Group Information:"
+getent group "$group"

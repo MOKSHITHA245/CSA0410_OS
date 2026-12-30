@@ -1,0 +1,26 @@
+#!/bin/bash
+
+echo "INFO: System started" > system.log
+echo "ERROR: File not found" >> system.log
+echo "INFO: User logged in" >> system.log
+echo "WARNING: Low memory" >> system.log
+echo "ERROR: Permission denied" >> system.log
+echo "INFO: Process completed" >> system.log
+
+echo "Log File Analysis"
+echo "------------------"
+
+echo "Total Number of Log Entries:"
+wc -l < system.log
+
+echo "Error Messages:"
+grep "ERROR" system.log
+
+echo "Total Errors:"
+grep -c "ERROR" system.log
+
+echo "Warning Messages:"
+grep "WARNING" system.log
+
+echo "Total Warnings:"
+grep -c "WARNING" system.log

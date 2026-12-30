@@ -1,0 +1,15 @@
+#!/bin/bash
+
+echo "Process Information"
+
+echo "Process ID (PID): $$"
+
+echo "Parent Process ID (PPID): $PPID"
+
+echo "Current User: $(whoami)"
+
+echo "Current Directory: $(pwd)"
+
+echo "Running Processes:"
+
+ps -ef | head -10

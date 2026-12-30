@@ -1,0 +1,21 @@
+#!/bin/bash
+
+mkdir -p backup
+
+echo "Enter file name:"
+read file
+
+if [ -f "$file" ]
+then
+    cp "$file" backup/
+
+    echo "Backup created successfully"
+
+    echo "Recovering file..."
+
+    cp "backup/$file" "recovered_$file"
+
+    echo "File recovered successfully"
+else
+    echo "File does not exist"
+fi

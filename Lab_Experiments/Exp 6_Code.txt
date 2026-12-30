@@ -1,0 +1,4 @@
+touch sample.txt
+echo "Linux File Permission Experiment" > sample.txt
+chmod 644 sample.txt
+chmod u+x sample.txt
